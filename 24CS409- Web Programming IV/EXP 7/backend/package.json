@@ -1,0 +1,16 @@
+{
+  "name": "exp7-websockets-backend",
+  "version": "1.0.0",
+  "description": "Experiment 7: Real-Time Web Application using WebSockets (Socket.IO + Express + MongoDB)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mongoose": "^8.5.0",
+    "socket.io": "^4.8.1"
+  }
+}
